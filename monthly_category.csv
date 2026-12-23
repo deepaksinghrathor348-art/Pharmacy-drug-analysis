@@ -1,0 +1,97 @@
+Month,Category,NetRevenue,GrowthPct,NetRevenueFourStores,GrowthPctFourStores
+2025-09,Analgesics,3612.55,,3612.55,
+2025-09,Antibiotics,8343.9,,8343.9,
+2025-09,Antidiabetics,8857.45,,8857.45,
+2025-09,Antihistamines,6058.35,,6058.35,
+2025-09,Antihypertensives,9321.25,,9321.25,
+2025-09,Gastrointestinal,5333.5,,5333.5,
+2025-09,Lipid-lowering,7246.25,,7246.25,
+2025-09,Vitamins & supplements,6649.0,,6649.0,
+2025-10,Analgesics,3092.1,-14.4,3092.1,-14.4
+2025-10,Antibiotics,6799.65,-18.5,6799.65,-18.5
+2025-10,Antidiabetics,5856.6,-33.9,5856.6,-33.9
+2025-10,Antihistamines,4194.05,-30.8,4194.05,-30.8
+2025-10,Antihypertensives,8141.0,-12.7,8141.0,-12.7
+2025-10,Gastrointestinal,6742.3,26.4,6742.3,26.4
+2025-10,Lipid-lowering,7789.5,7.5,7789.5,7.5
+2025-10,Vitamins & supplements,3877.75,-41.7,3877.75,-41.7
+2025-11,Analgesics,2163.05,-30.0,2110.45,-31.7
+2025-11,Antibiotics,6599.55,-2.9,6347.55,-6.6
+2025-11,Antidiabetics,7112.05,21.4,7033.85,20.1
+2025-11,Antihistamines,4944.2,17.9,4846.8,15.6
+2025-11,Antihypertensives,8776.5,7.8,8520.0,4.7
+2025-11,Gastrointestinal,4727.75,-29.9,4727.75,-29.9
+2025-11,Lipid-lowering,13148.5,68.8,12203.5,56.7
+2025-11,Vitamins & supplements,7351.25,89.6,7091.25,82.9
+2025-12,Analgesics,3472.05,60.5,2652.95,25.7
+2025-12,Antibiotics,9141.1,38.5,8156.0,28.5
+2025-12,Antidiabetics,9035.05,27.0,7297.8,3.8
+2025-12,Antihistamines,3371.7,-31.8,2898.1,-40.2
+2025-12,Antihypertensives,10823.0,23.3,8482.0,-0.4
+2025-12,Gastrointestinal,5996.65,26.8,5715.25,20.9
+2025-12,Lipid-lowering,15387.0,17.0,13720.0,12.4
+2025-12,Vitamins & supplements,5672.5,-22.8,5288.0,-25.4
+2026-01,Analgesics,3777.65,8.8,3430.45,29.3
+2026-01,Antibiotics,7180.45,-21.4,6667.45,-18.3
+2026-01,Antidiabetics,9427.2,4.3,8110.6,11.1
+2026-01,Antihistamines,5224.55,55.0,4497.8,55.2
+2026-01,Antihypertensives,13103.25,21.1,11618.25,37.0
+2026-01,Gastrointestinal,7313.7,22.0,6004.45,5.1
+2026-01,Lipid-lowering,13121.25,-14.7,11554.25,-15.8
+2026-01,Vitamins & supplements,8552.0,50.8,6644.0,25.6
+2026-02,Analgesics,2421.25,-35.9,1686.65,-50.8
+2026-02,Antibiotics,6764.45,-5.8,5591.85,-16.1
+2026-02,Antidiabetics,11025.65,17.0,9258.45,14.2
+2026-02,Antihistamines,6589.35,26.1,5106.35,13.5
+2026-02,Antihypertensives,11275.25,-14.0,10500.25,-9.6
+2026-02,Gastrointestinal,5601.85,-23.4,4522.95,-24.7
+2026-02,Lipid-lowering,12693.75,-3.3,10529.0,-8.9
+2026-02,Vitamins & supplements,6717.5,-21.5,6667.5,0.4
+2026-03,Analgesics,2567.45,6.0,2409.25,42.8
+2026-03,Antibiotics,7136.6,5.5,6271.2,12.1
+2026-03,Antidiabetics,10239.85,-7.1,8232.7,-11.1
+2026-03,Antihistamines,8196.65,24.4,6710.2,31.4
+2026-03,Antihypertensives,8499.0,-24.6,6908.25,-34.2
+2026-03,Gastrointestinal,9284.65,65.7,8392.85,85.6
+2026-03,Lipid-lowering,15270.75,20.3,13804.0,31.1
+2026-03,Vitamins & supplements,4664.5,-30.6,3838.5,-42.4
+2026-04,Analgesics,3150.55,22.7,2834.9,17.7
+2026-04,Antibiotics,5703.0,-20.1,5129.0,-18.2
+2026-04,Antidiabetics,8283.15,-19.1,7225.55,-12.2
+2026-04,Antihistamines,6722.15,-18.0,5254.55,-21.7
+2026-04,Antihypertensives,10187.75,19.9,7567.25,9.5
+2026-04,Gastrointestinal,8678.6,-6.5,7914.35,-5.7
+2026-04,Lipid-lowering,12438.5,-18.5,10498.75,-23.9
+2026-04,Vitamins & supplements,4359.75,-6.5,3230.0,-15.9
+2026-05,Analgesics,3064.7,-2.7,2747.0,-3.1
+2026-05,Antibiotics,9510.7,66.8,6995.3,36.4
+2026-05,Antidiabetics,10299.05,24.3,9150.55,26.6
+2026-05,Antihistamines,4513.4,-32.9,3952.25,-24.8
+2026-05,Antihypertensives,12040.0,18.2,10315.5,36.3
+2026-05,Gastrointestinal,9625.15,10.9,8264.9,4.4
+2026-05,Lipid-lowering,16004.0,28.7,13323.5,26.9
+2026-05,Vitamins & supplements,5698.75,30.7,4664.75,44.4
+2026-06,Analgesics,3806.8,24.2,2906.0,5.8
+2026-06,Antibiotics,8970.9,-5.7,8335.7,19.2
+2026-06,Antidiabetics,7785.0,-24.4,7076.3,-22.7
+2026-06,Antihistamines,3140.6,-30.4,2268.9,-42.6
+2026-06,Antihypertensives,9493.75,-21.1,8260.25,-19.9
+2026-06,Gastrointestinal,7345.8,-23.7,5786.8,-30.0
+2026-06,Lipid-lowering,13966.25,-12.7,13567.0,1.8
+2026-06,Vitamins & supplements,4848.0,-14.9,4358.5,-6.6
+2026-07,Analgesics,3729.7,-2.0,3118.1,7.3
+2026-07,Antibiotics,9235.5,2.9,6717.1,-19.4
+2026-07,Antidiabetics,10232.35,31.4,9407.85,32.9
+2026-07,Antihistamines,3577.2,13.9,1830.8,-19.3
+2026-07,Antihypertensives,9730.5,2.5,8485.0,2.7
+2026-07,Gastrointestinal,7493.9,2.0,5915.0,2.2
+2026-07,Lipid-lowering,13543.25,-3.0,11808.75,-13.0
+2026-07,Vitamins & supplements,5123.0,5.7,3717.75,-14.7
+2026-08,Analgesics,4245.55,13.8,3495.45,12.1
+2026-08,Antibiotics,10276.7,11.3,9075.05,35.1
+2026-08,Antidiabetics,7546.4,-26.2,6035.6,-35.8
+2026-08,Antihistamines,6898.35,92.8,5716.05,212.2
+2026-08,Antihypertensives,10128.75,4.1,8944.25,5.4
+2026-08,Gastrointestinal,8513.35,13.6,7784.25,31.6
+2026-08,Lipid-lowering,10417.5,-23.1,9218.0,-21.9
+2026-08,Vitamins & supplements,5605.0,9.4,4675.75,25.8
